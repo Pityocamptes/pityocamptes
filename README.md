@@ -27,7 +27,7 @@ flowchart TB
 | [uipath-eob-denial-automation](https://github.com/Pityocamptes/uipath-eob-denial-automation) | UiPath dispatcher, performer and reporter, with an Orchestrator queue and Action Center | All 81 lines from 14 PDFs correct |
 | [powerautomate-eob-denials](https://github.com/Pityocamptes/powerautomate-eob-denials) | The same process in Power Automate Desktop, with a queue built in Access | 48 of 49 generated denials correct, 0 wrong actions |
 | [uipath-denial-coded-agent](https://github.com/Pityocamptes/uipath-denial-coded-agent) | The agent as a UiPath coded agent in LangGraph that stops and waits for a person | 129 of 130 correct, 0 wrong actions |
-| [automationanywhere-eob-denials](https://github.com/Pityocamptes/automationanywhere-eob-denials) | A simpler, rules-only version in Automation Anywhere: a TaskBot that routes denials from a lookup table | 10-line sample handled as designed, and a rerun added nothing |
+| [automationanywhere-eob-denials](https://github.com/Pityocamptes/automationanywhere-eob-denials) | A simpler, rules-only version in Automation Anywhere: a TaskBot that routes denials from a lookup table and sends a line to a person when a needed fact is missing | 16-line sample handled as designed, and a rerun added nothing |
 
 Every miss was a line sent to a person that could have been worked. That costs a few minutes. A wrong action can cost the appeal, so that's the number I hold at zero.
 
