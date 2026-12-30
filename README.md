@@ -26,7 +26,7 @@ flowchart TB
 | [eob-denial-agent](https://github.com/Pityocamptes/eob-denial-agent) | Decides what to do with each claim line, using rules, guardrails and a local AI model | 129 of 130 correct, 0 wrong actions |
 | [uipath-eob-denial-automation](https://github.com/Pityocamptes/uipath-eob-denial-automation) | UiPath dispatcher, performer and reporter, with an Orchestrator queue and Action Center | All 81 lines from 14 PDFs correct |
 | [powerautomate-eob-denials](https://github.com/Pityocamptes/powerautomate-eob-denials) | The same process in Power Automate Desktop, with a queue built in Access | 48 of 49 generated denials correct, 0 wrong actions |
-| [uipath-denial-coded-agent](https://github.com/Pityocamptes/uipath-denial-coded-agent) | The agent as a UiPath coded agent in LangGraph that stops and waits for a person | 129 of 130 correct, 0 wrong actions |
+| [uipath-denial-coded-agent](https://github.com/Pityocamptes/uipath-denial-coded-agent) | The agent as a UiPath coded agent in LangGraph that stops and waits for a person | 129 of 130 correct, 0 wrong actions | | [automationanywhere-eob-denials](https://github.com/Pityocamptes/automationanywhere-eob-denials) | A simpler, rules-only version in Automation Anywhere: a TaskBot that routes denials from a lookup table | 10-line sample handled as designed, and a rerun added nothing |
 
 Every miss was a line sent to a person that could have been worked. That costs a few minutes. A wrong action can cost the appeal, so that's the number I hold at zero.
 
@@ -42,4 +42,4 @@ Every miss was a line sent to a person that could have been worked. That costs a
 
 The EOBs are made up and come in two layouts, and the billing policy is simplified. The results show the design works from end to end. They don't show how it would do on a real payer's documents.
 
-**Tools:** UiPath (REFramework, Orchestrator, Document Understanding, Action Center), Power Automate Desktop, C#, Python, LangGraph, REST APIs, Microsoft Graph, Azure Document Intelligence, OpenAI, Ollama
+**Tools:** UiPath (REFramework, Orchestrator, Document Understanding, Action Center), Power Automate Desktop, Automation Anywhere (Community Edition), C#, Python, LangGraph, REST APIs, Microsoft Graph, Azure Document Intelligence, OpenAI, Ollama
